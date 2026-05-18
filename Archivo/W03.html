@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W03 - Desarrollo del Mueble IKEA</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+color:#333;
+}
+
+header{
+background:#2f3e55;
+color:white;
+padding:20px 0;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+#logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-right:20px;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+.banner{
+background:white;
+padding:40px;
+display:flex;
+align-items:center;
+gap:30px;
+margin-top:20px;
+border-radius:10px;
+}
+
+.banner img{
+width:100%;
+border-radius:10px;
+height:350px;
+object-fit:cover;
+}
+
+.btn{
+background:#e74c3c;
+color:white;
+padding:12px 18px;
+text-decoration:none;
+display:inline-block;
+margin-top:15px;
+border-radius:5px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:40px 0;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:8px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:6px;
+}
+
+h2{
+margin-top:40px;
+color:#2f3e55;
+}
+
+.paso{
+background:white;
+padding:30px;
+margin-top:30px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.paso img{
+width:100%;
+max-width:700px;
+height:350px;
+object-fit:contain;
+display:block;
+margin:20px auto;
+border-radius:10px;
+background:white;
+padding:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.12);
+transition:0.3s;
+}
+
+.paso img:hover{
+transform:scale(1.02);
+}
+
+.video{
+background:white;
+padding:30px;
+margin-top:40px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+footer{
+background:#2f3e55;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:900px){
+
+.features{
+grid-template-columns:1fr;
+}
+
+.banner{
+flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+
+<div id="logo">
+Desarrollo del Producto - Metodología IKEA
+</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#proceso">Proceso</a>
+<a href="#galeria">Galería</a>
+<a href="#video">Video</a>
+</nav>
+
+</div>
+</header>
+
+<section class="banner container">
+
+<div>
+<h2>Diseño y fabricación de una silla estilo IKEA</h2>
+
+<p>
+En este proyecto se desarrolló una silla funcional utilizando
+la metodología IKEA, enfocándose en el diseño minimalista,
+la facilidad de ensamblaje y la optimización de materiales.
+</p>
+
+<a href="#proceso" class="btn">
+Ver proceso
+</a>
+
+</div>
+
+<div>
+<img src="html5up-halcyonic/images/Captura de pantalla 2026-05-11 130755.jpg">
+</div>
+
+</section>
+
+<section id="galeria" class="container">
+
+<h2>Resumen del Proyecto</h2>
+
+<div class="features">
+
+<div class="card">
+<img src="html5up-halcyonic/images/boceto.jpg">
+
+<h3>Boceto Inicial</h3>
+
+<p>
+Diseño realizado a mano para definir la estructura,
+la forma y el estilo de la silla.
+</p>
+
+</div>
+
+<div class="card">
+<img src="html5up-halcyonic/images/FUSION360.jpg">
+
+<h3>Modelado 3D</h3>
+
+<p>
+Desarrollo del diseño utilizando AutoCAD y Fusion 360
+para parametrizar las piezas.
+</p>
+
+</div>
+
+<div class="card">
+<img src="html5up-halcyonic/images/CORTE_LASER.jpg">
+
+<h3>Corte Láser</h3>
+
+<p>
+Fabricación de las piezas en MDF utilizando una
+cortadora láser Nextion.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="proceso" class="container">
+
+<h2>Proceso de Desarrollo</h2>
+
+<div class="paso">
+
+<h3>1. Análisis y diseño</h3>
+
+<p>
+Primero se analizaron tendencias de muebles utilizando
+bases de datos de Kaggle y dashboards para identificar
+qué tipo de muebles son más utilizados actualmente.
+Con esta información se diseñó una silla funcional,
+minimalista y fácil de ensamblar.
+</p>
+
+<img src="html5up-halcyonic/images/DASHOBOARD.jpg">
+
+</div>
+
+<div class="paso">
+
+<h3>2. Bocetado del producto</h3>
+
+<p>
+Se realizó un boceto inicial en papel para definir
+la estructura principal de la silla, incluyendo
+el asiento, espaldar y soportes laterales.
+</p>
+
+<img src="html5up-halcyonic/images/BOCETO2.jpg">
+
+</div>
+
+<div class="paso">
+
+<h3>3. Parametrización y modelado</h3>
+
+<p>
+El diseño fue desarrollado en Fusion 360 utilizando
+parámetros para adaptar las medidas automáticamente
+según el espesor del MDF y la tolerancia del corte láser.
+</p>
+
+<img src="html5up-halcyonic/images/Parametros.jpg">
+
+</div>
+
+<div class="paso">
+
+<h3>4. Corte y fabricación</h3>
+
+<p>
+Las piezas fueron cortadas en MDF utilizando
+una máquina láser Nextion. Antes del corte final
+se realizaron pruebas para verificar el correcto encaje.
+</p>
+
+<img src="html5up-halcyonic/images/Corte2.jpg">
+
+</div>
+
+<div class="paso">
+
+<h3>5. Ensamble final</h3>
+
+<p>
+La silla fue ensamblada mediante un sistema de encaje,
+sin necesidad de tornillos ni adhesivos, siguiendo
+la metodología IKEA de armado sencillo y práctico.
+</p>
+
+<img src="html5up-halcyonic/images/ensamble23.jpg">
+
+</div>
+
+</section>
+
+<section id="video" class="container video">
+
+<h2>Video Explicativo</h2>
+
+<p>
+En el siguiente video se muestra el proceso completo
+de diseño, corte y ensamblaje de la silla.
+</p>
+
+<!-- PEGA AQUÍ TU VIDEO -->
+
+<video width="100%" controls>
+<source src="html5up-halcyonic/images/PROYECTO IKEA.mp4" type="video/mp4">
+Tu navegador no soporta videos.
+</video>
+
+</section>
+
+<footer>
+© Proyecto IKEA - Universidad de Cuenca
+</footer>
+
+</body>
+</html>

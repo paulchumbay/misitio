@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto W02</title>
+
+<style>
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+margin:0;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+}
+
+h1{
+color:#2f3e55;
+}
+
+.paso{
+margin-top:40px;
+}
+
+.btn{
+display:inline-block;
+margin-bottom:20px;
+background:#2f3e55;
+color:white;
+padding:10px 15px;
+text-decoration:none;
+border-radius:5px;
+}
+
+.paso h4{
+color:#2f3e55;
+margin-top:20px;
+}
+
+.paso p{
+line-height:1.6;
+}
+
+/* GALERIA BONITA */
+.galeria{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+margin-top:15px;
+}
+
+.galeria img{
+width:100%;
+aspect-ratio:4/3;
+object-fit:contain;
+background:white;
+padding:8px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* celular */
+@media(max-width:700px){
+.galeria{
+grid-template-columns:1fr;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="W01.html" class="btn">← Volver</a>
+
+<h1>Entre clases y prisa:</h1>
+<p>La deshidratación como riesgo en la comunidad universitaria.</p>
+
+<div class="paso">
+<h3>¿Cuál es el propósito?</h3>
+<p>
+Evaluar, mediante la opinión de los estudiantes y análisis estadístico, 
+los factores más influyentes en la ausencia de bebederos en el campus 
+Balzay de la Universidad de Cuenca.
+</p>
+
+<div class="galeria">
+<img src="html5up-halcyonic/images/Desidratacion.jpg">
+</div>
+
+</div>
+
+<div class="paso">
+<h3>Los Datos Hablan</h3>
+<p>
+Este estudio analiza la falta de bebederos en el campus Balzay a partir 
+de la valoración de los estudiantes, quienes calificaron criterios como 
+diseño, ubicación, salubridad, infraestructura y gestión administrativa. 
+Los datos fueron procesados en RStudio y analizados con herramientas 
+estadísticas para identificar los factores más influyentes.
+</p>
+
+<div class="galeria">
+<img src="html5up-halcyonic/images/Datos recolectados.jpg">
+</div>
+
+</div>
+
+<div class="paso">
+<h3>Lo que Descubrimos</h3>
+<p>
+Al comparar todos los criterios evaluados para el campus Balzay, se 
+observa una clara jerarquía en las prioridades. La salubridad se 
+posiciona como la prioridad principal, seguida del costo y la 
+infraestructura. Los factores sociales y ambientales presentan menor 
+influencia.
+</p>
+
+<div class="galeria">
+<img src="html5up-halcyonic/images/boxplot.jpg">
+<img src="html5up-halcyonic/images/Normal.jpg">
+</div>
+
+</div>
+
+<div class="paso">
+<h3>Lo que revelaron los datos</h3>
+
+<h4>Prioridad Crítica</h4>
+<p>
+La Salubridad se posiciona como el factor determinante. Es el único 
+criterio con puntuación máxima, lo que indica que cualquier solución 
+debe garantizar primero la higiene y potabilidad del agua.
+</p>
+
+<h4>Prioridad Alta</h4>
+<p>
+Costo, Infraestructura, Ubicación, Diseño y Material.
+</p>
+
+<h4>Prioridad Moderada</h4>
+<p>
+Gestión Administrativa, Cultura o Factor Social y Factores Ambientales.
+</p>
+
+</div>
+
+<div class="paso">
+<h3>Lo que reveló la estadística</h3>
+<p>
+Las pruebas de normalidad e hipótesis confirmaron que el modelo es 
+estadísticamente significativo (p-value < 0.05). Los factores 
+ambientales, salubridad y cultura o factor social resultaron 
+significativos. El análisis de residuos mostró un comportamiento 
+cercano a la normalidad, validando el modelo.
+</p>
+
+<div class="galeria">
+<img src="html5up-halcyonic/images/RSTUDIO.jpg">
+<img src="html5up-halcyonic/images/R.jpg">
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

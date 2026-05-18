@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Página</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+}
+
+header{
+background:#2f3e55;
+color:white;
+padding:20px 0;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+#logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-right:20px;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+.banner{
+background:white;
+padding:40px;
+display:flex;
+align-items:center;
+gap:30px;
+}
+
+.banner img{
+width:100%;
+border-radius:10px;
+}
+
+.btn{
+background:#e74c3c;
+color:white;
+padding:12px 18px;
+text-decoration:none;
+display:inline-block;
+margin-top:15px;
+border-radius:5px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:40px 0;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:8px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:6px;
+}
+
+footer{
+background:#2f3e55;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:900px){
+.features{
+grid-template-columns:repeat(2,1fr);
+}
+.banner{
+flex-direction:column;
+}
+}
+#proyectos h2{
+margin-top:40px;
+}
+
+.proyecto{
+cursor:pointer;
+transition:0.3s;
+}
+
+.proyecto:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.proyecto img{
+height:200px;
+object-fit:cover;
+}
+
+#proyectos p{
+color:#555;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<div id="logo">Innovar para evolucionar: nuevos productos en acción</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#about">About Me</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#">Contacto</a>
+</nav>
+</div>
+</header>
+
+<section class="banner container">
+<div>
+<h2>Más que un equipo de trabajo... </h2>
+<p>Somos amigos que comparten la motivación 
+    de construir algo propio.</p>
+<a href="#" class="btn">Haz clic aquí</a>
+</div>
+
+<div>
+<img src="html5up-halcyonic/images/foto1.jpg">
+</div>
+</section>
+
+<section class="container features">
+
+<div class="card">
+<img src="https://picsum.photos/300/200?1">
+<h3>Bienvenido</h3>
+<p>Esta es la primera sección de tu página web.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?2">
+<h3>Diseño moderno</h3>
+<p>Plantilla limpia y adaptable a dispositivos.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?3">
+<h3>Responsivo</h3>
+<p>Funciona en celular, tablet y PC.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?4">
+<h3>Fácil editar</h3>
+<p>Puedes agregar más contenido después.</p>
+</div>
+
+</section>
+<section id="about" class="container">
+<h2>About Me - Nuestro Equipo</h2>
+
+<div class="features">
+
+<div class="card">
+<img src="html5up-halcyonic/images/Josue.jpg">
+<h3>Hola, mi nombre es Josue Chuchuca</h3>
+<p>Tengo 20 años y me considero una persona amistosa y activa. Me gusta mucho la tecnología como los softwares de dibujo que me permiten el diseño y solución de problemas.  Mi compromiso aquí es aportar el mayor esfuerzo y dedicación para que junto a mi equipo, alcancemos nuestras metas comunes.</p>
+</div>
+
+<div class="card">
+<img src="html5up-halcyonic/images/lefter.jpg">
+<h3>Hola, mi nombre es Lefter Gualán</h3>
+<p>Me considero una persona tranquila, estratégica y directa, lo que me permite analizar situaciones con claridad y tomar decisiones bien pensadas.
+Ahora busco fortalecer habilidades como el liderazgo, el emprendimiento y la confianza en mí mismo. En mi tiempo libre disfruto hacer actividades al aire libre, actividades que prefiero compartir con amigos, ya que valoro el trabajo en equipo y la convivencia.</p>
+</div>
+
+<div class="card">
+<img src="html5up-halcyonic/images/julissa.jpg">
+<h3>Hola, mi nombre es Julissa Piscocama</h3>
+<p> Me defino como una persona perseverante, organizada, tranquila y amistosa, con ganas constantes de aprender.
+Me gusta trabajar en equipo para poder fortalecer mi conocimiento y formar lazos de amistad. 
+Mi meta es crecer profesionalmente, desarrollar nuevas habilidades creativas y aportar con ideas que puedan ayudar a la sociedad..</p>
+</div>
+
+<div class="card">
+<img src="html5up-halcyonic/images/Paul.jpg">
+<h3>Hola, mi nombre es Paul Chumbay</h3>
+<p>Estudiante apasionado por la tecnología y la innovación, motivado por crear proyectos útiles y desarrollar ideas en equipo. Mi meta es desarrollar proyectos innovadores que generen impacto real y aporten soluciones útiles a la sociedad.</p>
+</div>
+
+</div>
+</section>
+
+<section id="proyectos" class="container">
+<h2>Mis Proyectos</h2>
+<p>Selecciona un proyecto para ver el proceso y evidencias.</p>
+
+<div class="features">
+
+<div class="card proyecto">
+<a href="W02.html" target="_blank">
+<img src="html5up-halcyonic/images/dest-campusbalz-2.jpg">
+<h3>Entre clases y prisa:</h3>
+<p>La deshidratación como riesgo en la comunidad universitaria.</p>
+</a>
+</div>
+
+<div class="card proyecto">
+<a href="W03.html" target="_blank">
+<img src="html5up-halcyonic/images/porte-1024x683.jpg">
+<h3>Creando Experiencias: Diseño de una Silla Estilo IKEA</h3>
+<p>Más que fabricar un mueble, buscamos crear una experiencia sencilla, funcional y accesible para todos.</p>
+</a>
+</div>
+
+<div class="card proyecto">
+<a href="proyecto3.html" target="_blank">
+<img src="https://picsum.photos/400/250?3">
+<h3>Diseño en Fusion 360</h3>
+<p>Modelado y desarrollo de piezas 3D.</p>
+</a>
+</div>
+
+<div class="card proyecto">
+<a href="proyecto4.html" target="_blank">
+<img src="https://picsum.photos/400/250?4">
+<h3>Proyecto en desarrollo</h3>
+<p>Nuevo proyecto en proceso.</p>
+</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+© Tu página web
+</footer>
